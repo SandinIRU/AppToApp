@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AppToApp</string>
+
+    <!-- Task 1 -->
+    <string name="hint_phone">Phone number (e.g., 0771234567)</string>
+    <string name="btn_dial">Dial number</string>
+    <string name="hint_map">Place or lat,lng (e.g., Colombo)</string>
+    <string name="btn_map">Open in Maps</string>
+    <string name="hint_sms_to">SMS to (e.g., 0771234567)</string>
+    <string name="hint_sms_body">SMS body (e.g., Hello!)</string>
+    <string name="btn_sms">Send SMS (open app)</string>
+    <string name="hint_email_to">Email to (e.g., someone@example.com)</string>
+    <string name="hint_email_subject">Email subject</string>
+    <string name="hint_email_body">Email body</string>
+    <string name="btn_email">Send Email (open app)</string>
+    <string name="hint_url">Website URL (e.g., google.com)</string>
+    <string name="btn_browser">Open in Browser</string>
+
+    <!-- Task 2 -->
+    <string name="btn_pick_contact">Pick a Contact</string>
+    <string name="contact_placeholder">Selected contact will appear here</string>
+    <string name="contact_photo">Contact photo</string>
+</resources>
